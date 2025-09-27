@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GDG DevFest 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <img src="assets/gdg_logo.webp" alt="GDG Logo" class="gdg-logo">
+        
+        <h1>GDG DevFest 2025 - Ignite Your Tech Journey!</h1>
+        <p>A day of learning, networking, and fun for developers and tech enthusiasts.</p>
+    </header>
+
+    <main class="container">
+        <section class="event-info">
+            <h2>Event Details</h2>
+            <p class="date-time">🗓️ **Date:** October 26, 2025 | 🕘 **Time:** 9:00 AM - 5:00 PM</p>
+            <p class="location">📍 **Location:** Tech Hub Convention Center, Hall A</p>
+
+            <button id="toggle-schedule" class="primary-btn">View Full Schedule</button>
+            
+            <div id="schedule-details" class="hidden">
+                <h3>Full Day Schedule</h3>
+                <ul>
+                    <li>**9:00 AM:** Registration & Networking Breakfast</li>
+                    <li>**10:00 AM:** Keynote: The Future of AI in Web Development</li>
+                    <li>**11:00 AM - 1:00 PM:** Concurrent Tracks (Mobile, Cloud, Web)</li>
+                    <li>**1:00 PM:** Sponsored Lunch Break</li>
+                    <li>**2:00 PM - 4:00 PM:** Workshops & Codelabs</li>
+                    <li>**4:00 PM:** Closing Remarks & Prize Giveaways</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="registration">
+            <h2>Secure Your Spot</h2>
+            <form id="registration-form">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="department">Department / Company</label>
+                <input type="text" id="department" name="department" required>
+
+                <button type="submit" class="primary-btn submit-btn">Register Now</button>
+                <p id="thank-you-message" class="hidden success-message">Thank you! Your registration is confirmed!</p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Google Developers Group (GDG). All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
